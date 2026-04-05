@@ -1,0 +1,2 @@
+# CiscoPacketTracer-project-21-VLAN-EnterpriseLab-SoftwareEngineering-VLAN-10-HR-VLAN30-with-372-Hosts
+I’m happy to share my latest Cisco Packet Tracer project – a multi‑department enterprise network featuring two isolated VLANs.This lab simulates a realistic corporate environment – perfect for practising VLAN management, switch configuration, and scalable network design for up to 400+ end devices.
